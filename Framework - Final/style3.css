@@ -1,0 +1,157 @@
+/* ------------------------------------- */
+/* Reinicio de los estilos para borrar modificaciones del navegador */
+/* ------------------------------------- */
+
+*{
+    margin: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 100%;
+}
+
+
+/* ------------------------------------- */
+/* Estilos para el HOME */
+/* ------------------------------------- */
+
+body{ background-color: #ffffff;
+
+}
+
+
+h1{
+     font-family: "Cabin", sans-serif;
+    font-size: 150pt;
+    text-align: center; 
+    color: #ffffff;
+}
+
+h2{
+     font-family: "Cabin", sans-serif;
+    font-size: 30pt;
+    text-align: center;
+    color: #ffffff;
+}
+
+
+h3{
+    
+     font-family: "Cabin", sans-serif;
+    font-size: 20pt;
+    text-align: center;
+    color: #ec6221;
+}
+
+p {
+    font-family: "Cabin", sans-serif;
+    font-size: 16pt;
+    text-align: left;
+    color: #ffffff;
+
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+}
+
+nav a{
+    font-family: "Cabin", sans-serif;
+    font-size: 40pt;
+    padding: 1%;
+    text-decoration: none;
+    color: #ec6221;
+    background-color: #ffffff;
+    margin: 50px;
+    border-radius: 12px;
+      width: 45%;
+height: 100px;
+text-align: center;
+}
+
+img{
+    width:100%;
+    display: block;
+    margin: 2px auto;
+    float: center;
+   
+}
+
+/* ------------------------------------- */
+/* Estilos para las secciones */
+/* ------------------------------------- */
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+}
+
+header{
+    background-color: #ec6221;
+    padding: 5%;
+}
+
+
+nav{
+    background-color: #ec6221;
+    padding: 5%;
+
+}
+
+section{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 800px; /* Esta propiedad se puede cambiar según el alto del contenido */ 
+    background-color: #ffffff;
+    padding: 5%;
+}
+
+footer{
+    font-family: "Cabin", sans-serif;
+    background-color: #ec6221;
+    padding: 1%;
+    text-align: center;
+    font-size: 36px;
+    color: #ffffff;
+}
+
+
+.content-block {
+    background-color: #ec6221;
+    padding: 2%;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    line-height: 1.5; 
+}
+
+a{
+    font-family: "Cabin", sans-serif;
+    background-color: #ec6221;
+    padding: 1%;
+    text-align: center;
+    font-size: 36px;
+    color: #ffffff;
+}
+
+gallery-flex {
+    display: flex; /* Habilitar Flexbox */
+    flex-direction: row; /* Imágenes en fila (por defecto) */
+    justify-content: space-between; /* Espaciar uniformemente */
+    align-items: center;
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan si no caben */
+    margin: 30px 0;
+    gap: 10px; /* Espacio entre las imágenes */
+}
+
+.gallery-flex img {
+    /* Cada imagen toma aproximadamente el 25% del contenedor, menos el espacio entre ellas */
+    width: calc(25% - 8px); 
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #CCCCCC;
+    transition: transform 0.3s;
+}
